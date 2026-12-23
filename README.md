@@ -1,6 +1,10 @@
+# Hi, I'm Janki Gohil 👋
+ 
+**Front-end Developer | React · Next.js · TypeScript**
+
 # 🔍 The JavaScript Treasure Hunt
 
-I'm a front-end developer working mostly in React, and I'm filling in the JavaScript fundamentals I skipped along the way. **One concept a day for 30 days**, with notes, runnable code, and an article for each.
+I'm a front-end developer working mostly in React, I build clean, useful web interfaces, and I'm currently going deep on JavaScript fundamentals through a 30-day challenge,**The JavaScript Treasure Hunt : One concept a day for 30 days**, with notes, runnable code, and an article for each.
 
 ## 📅 Progress
 
