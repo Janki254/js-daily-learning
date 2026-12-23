@@ -1,12 +1,35 @@
-# Hi, I'm Janki Gohil 👋
- 
-**Front-end Developer | React · Next.js · TypeScript**
-I build clean, useful web interfaces, and I'm currently going deep on JavaScript fundamentals through a public 30-day challenge, **The JavaScript Treasure Hunt**: one concept a day.
+# 🔍 The JavaScript Treasure Hunt
 
-## 🔍 Currently working on
-- 📖 [The JavaScript Treasure Hunt]
-(https://github.com/Janki254/js-daily-learning): daily JS fundamentals (closures, event loop, `this`, promises)
-- ⚛️ Building with Next.js and TypeScript
+I'm a front-end developer working mostly in React, and I'm filling in the JavaScript fundamentals I skipped along the way. **One concept a day for 30 days**, with notes, runnable code, and an article for each.
+
+## 📅 Progress
+
+| Day | Topic | Notes & Code | Article |
+|-----|-------|--------------|---------|
+| 1 | Execution Context & Call Stack | [day-01-execution-context](./day-01-execution-context) | coming soon |
+
+## 🗺️ Plan
+
+1. Execution context & call stack
+2. Hoisting & the temporal dead zone
+3. Scope & lexical environment
+4. Closures
+5. Event loop, microtasks & macrotasks
+6. Higher order functions
+7. `map`, `filter`, `reduce`
+8. Promises
+9. async / await
+10. Prototypes & inheritance
+11. `call`, `apply`, `bind`
+14. …and more as I find the gaps
+
+## 📁 How each day is organised
+
+```
+day-XX-topic/
+├── README.md     # my notes in plain English + an interview-ready answer
+└── example.js    # code you can run with: node example.js
+```
 
 ## 🛠️ Tech stack
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
