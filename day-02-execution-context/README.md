@@ -177,4 +177,4 @@ let a = 10;
 Run it with `node example.js`. See [example.js](./example.js).
  
 ## ✅ What I learned
-- (add your own one-liner here)
+- **Question:** How is my code actually executed? Or: *what happens when my JS code runs?*
