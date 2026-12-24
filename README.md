@@ -10,7 +10,8 @@ I'm a front-end developer working mostly in React, I build clean, useful web int
 
 | Day | Topic | Notes & Code | Article |
 |-----|-------|--------------|---------|
-| 1 | Execution Context & Call Stack | [day-01-js-fundamentals](./day-01-js-fundamentals) | coming soon |
+| 1 | JavaScript Fundamentals | [day-01-js-fundamentals](./day-01-js-fundamentals) | coming soon |
+| 2 | Execution Context & Call Stack | [day-02-execution-context](./day-02-execution-context) | coming soon |
 
 ## 🗺️ Plan
 
