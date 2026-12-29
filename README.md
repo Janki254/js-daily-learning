@@ -12,7 +12,8 @@ I'm a front-end developer working mostly in React, I build clean, useful web int
 |-----|-------|--------------|---------|
 | 1 | JavaScript Fundamentals | [day-01-js-fundamentals](./day-01-js-fundamentals) | coming soon |
 | 2 | Execution Context & Call Stack | [day-02-execution-context](./day-02-execution-context) | coming soon |
-| 3 | Hoisting | [day-03-hoisting](./day-03-hoisting) | coming soon |
+| 3 | Hoisting | [day-04-variable-environment](./day-04-variable-environment) | coming soon |
+| 3 | Hoisting | [day-04-variable-environment](./day-04-variable-environment) | coming soon |
 
 ## 🗺️ Plan
 
