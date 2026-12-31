@@ -111,6 +111,67 @@ Using the example above:
 | 8 | All code has run → **Global EC is popped**, stack is empty | *(empty)* |
 
 ---
+ 
+## 6. The shortest program in JS
+ 
+> The **shortest JS program is an empty file.**
+ 
+Even an empty file isn't really empty. The JS engine still:
+- creates the **Global Execution Context**
+- creates the **global object**, `window` (in the browser)
+- creates **`this`**, and at the global level `this` points to `window`
+ 
+```
+┌─ Global Execution Context ──────────────┐
+│  Global object : window                 │
+│  this          : window                 │
+└─────────────────────────────────────────┘
+        (all of this exists in an empty file)
+```
+ 
+### `window`, the global object
+- In the browser, the global object is called **`window`**.
+- It comes with **lots of built-in functions and variables** (`alert`, `setTimeout`, `document`, ...), created by the engine **before any code runs**.
+- At the **global level**, **`this === window`** is `true`.
+ 
+### Global variables and `window`
+ 
+```js
+var x = 10;
+ 
+console.log(x);        // 10
+console.log(window.x); // 10
+console.log(this.x);   // 10
+```
+ 
+All three print `10`, because a global `var` gets **attached to `window`**.
+Calling `x`, `window.x` and `this.x` at the global level all reach the **same variable**.
+ 
+### Where `var` and `let` / `const` are stored
+ 
+```js
+var a = 1;
+let b = 2;
+ 
+console.log(window.a); // 1
+console.log(window.b); // undefined
+```
+ 
+```
+ Global memory                       Script scope (separate)
+┌──────────────────────┐            ┌──────────────────────┐
+│ window                │           │ b : 2                │
+│   a : 1   ◄── var     │           │   ◄── let / const    │
+└──────────────────────┘            └──────────────────────┘
+```
+ 
+- **`var`** goes on the global object, so `window.a` works.
+- **`let` / `const`** live in a **separate "Script" scope**, **not** on `window`.
+ 
+### 💡 Good to know (extra, not from my notes)
+This is the **browser** behaviour. In **Node.js** there is no `window`: the global object is `globalThis`, top-level `this` is `module.exports` (an empty object), and a top-level `var` stays **local to the file**. So run `global-object.html` in a browser, not with `node`.
+ 
+---
 
 ## ⚡ Quick revision
 
@@ -120,6 +181,9 @@ Using the example above:
 4. Local variables **die** when the function returns (EC popped).
 5. Changing a local `x` never changes the global `x`.
 6. Not found locally → JS searches **outwards**: the **scope chain**.
+7. **Shortest program = empty file**, still gets a Global EC, `window` and `this`.
+8. Global level: **`this === window`**.
+9. Global `var` → on **`window`**. Global `let` / `const` → **not** on `window` (Script scope).
 
 ## 💻 Code
 Run it with `node example.js`. See [example.js](./example.js).
